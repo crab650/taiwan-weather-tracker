@@ -1,16 +1,16 @@
 {
   "location": "臺東縣",
-  "updated_at": "2026-12-03T10:18:08.377131+08:00",
+  "updated_at": "2026-12-03T11:18:12.211375+08:00",
   "forecast": [
     {
-      "start_time": "2026-12-03 06:00:00",
+      "start_time": "2026-12-03 12:00:00",
       "end_time": "2026-12-03 18:00:00",
       "weather_phenomenon": "晴時多雲",
       "weather_code": "2",
       "rain_probability": "10",
-      "min_temp": "21",
-      "max_temp": "28",
-      "comfort_index": "稍有寒意至舒適"
+      "min_temp": "24",
+      "max_temp": "29",
+      "comfort_index": "舒適"
     },
     {
       "start_time": "2026-12-03 18:00:00",
@@ -18,19 +18,19 @@
       "weather_phenomenon": "晴時多雲",
       "weather_code": "2",
       "rain_probability": "20",
-      "min_temp": "22",
+      "min_temp": "21",
       "max_temp": "24",
-      "comfort_index": "舒適"
+      "comfort_index": "稍有寒意至舒適"
     },
     {
       "start_time": "2026-12-04 06:00:00",
       "end_time": "2026-12-04 18:00:00",
-      "weather_phenomenon": "多雲時晴",
-      "weather_code": "3",
+      "weather_phenomenon": "晴時多雲",
+      "weather_code": "2",
       "rain_probability": "20",
-      "min_temp": "22",
-      "max_temp": "27",
-      "comfort_index": "舒適"
+      "min_temp": "21",
+      "max_temp": "28",
+      "comfort_index": "稍有寒意至悶熱"
     }
   ]
 }
