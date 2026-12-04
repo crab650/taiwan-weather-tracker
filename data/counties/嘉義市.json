@@ -1,16 +1,16 @@
 {
   "location": "嘉義市",
-  "updated_at": "2026-12-04T10:18:09.652376+08:00",
+  "updated_at": "2026-12-04T11:18:12.956527+08:00",
   "forecast": [
     {
-      "start_time": "2026-12-04 06:00:00",
+      "start_time": "2026-12-04 12:00:00",
       "end_time": "2026-12-04 18:00:00",
-      "weather_phenomenon": "多雲時陰",
-      "weather_code": "5",
+      "weather_phenomenon": "多雲時晴",
+      "weather_code": "3",
       "rain_probability": "0",
-      "min_temp": "17",
+      "min_temp": "24",
       "max_temp": "30",
-      "comfort_index": "稍有寒意至悶熱"
+      "comfort_index": "舒適至悶熱"
     },
     {
       "start_time": "2026-12-04 18:00:00",
@@ -29,7 +29,7 @@
       "weather_code": "2",
       "rain_probability": "0",
       "min_temp": "18",
-      "max_temp": "31",
+      "max_temp": "30",
       "comfort_index": "稍有寒意至悶熱"
     }
   ]
