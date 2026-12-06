@@ -1,25 +1,15 @@
 {
   "location": "臺中市",
-  "updated_at": "2026-12-06T16:18:12.265901+08:00",
+  "updated_at": "2026-12-06T17:18:09.871565+08:00",
   "forecast": [
-    {
-      "start_time": "2026-12-06 12:00:00",
-      "end_time": "2026-12-06 18:00:00",
-      "weather_phenomenon": "多雲",
-      "weather_code": "4",
-      "rain_probability": "10",
-      "min_temp": "27",
-      "max_temp": "33",
-      "comfort_index": "舒適至悶熱"
-    },
     {
       "start_time": "2026-12-06 18:00:00",
       "end_time": "2026-12-07 06:00:00",
       "weather_phenomenon": "多雲時晴",
       "weather_code": "3",
       "rain_probability": "10",
-      "min_temp": "22",
-      "max_temp": "27",
+      "min_temp": "23",
+      "max_temp": "28",
       "comfort_index": "舒適"
     },
     {
@@ -31,6 +21,16 @@
       "min_temp": "22",
       "max_temp": "31",
       "comfort_index": "舒適至悶熱"
+    },
+    {
+      "start_time": "2026-12-07 18:00:00",
+      "end_time": "2026-12-08 06:00:00",
+      "weather_phenomenon": "多雲",
+      "weather_code": "4",
+      "rain_probability": "10",
+      "min_temp": "23",
+      "max_temp": "27",
+      "comfort_index": "舒適"
     }
   ]
 }
