@@ -1,6 +1,6 @@
 {
   "location": "新北市",
-  "updated_at": "2026-12-10T05:18:08.032862+08:00",
+  "updated_at": "2026-12-10T06:18:09.464929+08:00",
   "forecast": [
     {
       "start_time": "2026-12-10 06:00:00",
@@ -8,8 +8,8 @@
       "weather_phenomenon": "陰短暫陣雨",
       "weather_code": "11",
       "rain_probability": "90",
-      "min_temp": "20",
-      "max_temp": "21",
+      "min_temp": "19",
+      "max_temp": "20",
       "comfort_index": "稍有寒意至舒適"
     },
     {
@@ -19,7 +19,7 @@
       "weather_code": "11",
       "rain_probability": "80",
       "min_temp": "19",
-      "max_temp": "20",
+      "max_temp": "19",
       "comfort_index": "稍有寒意"
     },
     {

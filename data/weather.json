@@ -1,7 +1,7 @@
 {
   "dataset_id": "F-C0032-001",
   "title": "台灣今明36小時天氣預報",
-  "updated_at": "2026-12-10T05:18:08.032862+08:00",
+  "updated_at": "2026-12-10T06:18:09.464929+08:00",
   "location_count": 22,
   "locations": {
     "嘉義縣": [
@@ -43,8 +43,8 @@
         "weather_phenomenon": "陰短暫陣雨",
         "weather_code": "11",
         "rain_probability": "90",
-        "min_temp": "20",
-        "max_temp": "21",
+        "min_temp": "19",
+        "max_temp": "20",
         "comfort_index": "稍有寒意至舒適"
       },
       {
@@ -54,7 +54,7 @@
         "weather_code": "11",
         "rain_probability": "80",
         "min_temp": "19",
-        "max_temp": "20",
+        "max_temp": "19",
         "comfort_index": "稍有寒意"
       },
       {
@@ -108,7 +108,7 @@
         "weather_code": "11",
         "rain_probability": "70",
         "min_temp": "19",
-        "max_temp": "21",
+        "max_temp": "20",
         "comfort_index": "稍有寒意至舒適"
       },
       {
@@ -139,7 +139,7 @@
         "weather_phenomenon": "陰短暫陣雨",
         "weather_code": "11",
         "rain_probability": "70",
-        "min_temp": "20",
+        "min_temp": "19",
         "max_temp": "21",
         "comfort_index": "稍有寒意至舒適"
       },
@@ -150,7 +150,7 @@
         "weather_code": "11",
         "rain_probability": "60",
         "min_temp": "18",
-        "max_temp": "20",
+        "max_temp": "19",
         "comfort_index": "稍有寒意"
       },
       {
@@ -171,8 +171,8 @@
         "weather_phenomenon": "陰短暫陣雨",
         "weather_code": "11",
         "rain_probability": "70",
-        "min_temp": "20",
-        "max_temp": "21",
+        "min_temp": "19",
+        "max_temp": "20",
         "comfort_index": "稍有寒意至舒適"
       },
       {
@@ -182,7 +182,7 @@
         "weather_code": "11",
         "rain_probability": "60",
         "min_temp": "19",
-        "max_temp": "20",
+        "max_temp": "19",
         "comfort_index": "稍有寒意"
       },
       {
@@ -236,7 +236,7 @@
         "weather_code": "11",
         "rain_probability": "80",
         "min_temp": "20",
-        "max_temp": "22",
+        "max_temp": "21",
         "comfort_index": "舒適"
       },
       {
@@ -268,7 +268,7 @@
         "weather_code": "11",
         "rain_probability": "70",
         "min_temp": "19",
-        "max_temp": "22",
+        "max_temp": "20",
         "comfort_index": "稍有寒意至舒適"
       },
       {
@@ -364,7 +364,7 @@
         "weather_code": "11",
         "rain_probability": "30",
         "min_temp": "21",
-        "max_temp": "26",
+        "max_temp": "24",
         "comfort_index": "舒適"
       },
       {
@@ -374,7 +374,7 @@
         "weather_code": "11",
         "rain_probability": "30",
         "min_temp": "20",
-        "max_temp": "23",
+        "max_temp": "22",
         "comfort_index": "稍有寒意至舒適"
       },
       {
@@ -428,7 +428,7 @@
         "weather_code": "11",
         "rain_probability": "90",
         "min_temp": "19",
-        "max_temp": "21",
+        "max_temp": "20",
         "comfort_index": "稍有寒意至舒適"
       },
       {
@@ -588,7 +588,7 @@
         "weather_code": "11",
         "rain_probability": "90",
         "min_temp": "19",
-        "max_temp": "21",
+        "max_temp": "20",
         "comfort_index": "稍有寒意至舒適"
       },
       {
@@ -652,7 +652,7 @@
         "weather_code": "11",
         "rain_probability": "30",
         "min_temp": "21",
-        "max_temp": "25",
+        "max_temp": "24",
         "comfort_index": "舒適"
       },
       {
