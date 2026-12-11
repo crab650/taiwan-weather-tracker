@@ -1,16 +1,16 @@
 {
   "location": "南投縣",
-  "updated_at": "2026-12-11T22:18:09.045801+08:00",
+  "updated_at": "2026-12-11T23:18:11.324736+08:00",
   "forecast": [
     {
-      "start_time": "2026-12-11 18:00:00",
+      "start_time": "2026-12-12 00:00:00",
       "end_time": "2026-12-12 06:00:00",
-      "weather_phenomenon": "多雲",
-      "weather_code": "4",
-      "rain_probability": "20",
+      "weather_phenomenon": "晴時多雲",
+      "weather_code": "2",
+      "rain_probability": "10",
       "min_temp": "18",
-      "max_temp": "24",
-      "comfort_index": "稍有寒意至舒適"
+      "max_temp": "20",
+      "comfort_index": "稍有寒意"
     },
     {
       "start_time": "2026-12-12 06:00:00",
