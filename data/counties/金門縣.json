@@ -1,25 +1,15 @@
 {
   "location": "金門縣",
-  "updated_at": "2026-12-11T16:18:11.038832+08:00",
+  "updated_at": "2026-12-11T17:18:11.591712+08:00",
   "forecast": [
-    {
-      "start_time": "2026-12-11 12:00:00",
-      "end_time": "2026-12-11 18:00:00",
-      "weather_phenomenon": "陰短暫陣雨",
-      "weather_code": "11",
-      "rain_probability": "90",
-      "min_temp": "16",
-      "max_temp": "18",
-      "comfort_index": "寒冷至稍有寒意"
-    },
     {
       "start_time": "2026-12-11 18:00:00",
       "end_time": "2026-12-12 06:00:00",
       "weather_phenomenon": "陰時多雲短暫陣雨",
       "weather_code": "10",
       "rain_probability": "40",
-      "min_temp": "14",
-      "max_temp": "16",
+      "min_temp": "15",
+      "max_temp": "15",
       "comfort_index": "寒冷"
     },
     {
@@ -28,9 +18,19 @@
       "weather_phenomenon": "多雲",
       "weather_code": "4",
       "rain_probability": "10",
-      "min_temp": "14",
-      "max_temp": "22",
+      "min_temp": "15",
+      "max_temp": "21",
       "comfort_index": "寒冷至舒適"
+    },
+    {
+      "start_time": "2026-12-12 18:00:00",
+      "end_time": "2026-12-13 06:00:00",
+      "weather_phenomenon": "陰天",
+      "weather_code": "7",
+      "rain_probability": "10",
+      "min_temp": "19",
+      "max_temp": "20",
+      "comfort_index": "稍有寒意"
     }
   ]
 }
