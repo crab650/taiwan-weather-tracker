@@ -1,13 +1,13 @@
 {
   "location": "連江縣",
-  "updated_at": "2026-12-12T22:18:09.889627+08:00",
+  "updated_at": "2026-12-12T23:18:10.976309+08:00",
   "forecast": [
     {
-      "start_time": "2026-12-12 18:00:00",
+      "start_time": "2026-12-13 00:00:00",
       "end_time": "2026-12-13 06:00:00",
       "weather_phenomenon": "陰短暫雨",
       "weather_code": "11",
-      "rain_probability": "90",
+      "rain_probability": "80",
       "min_temp": "16",
       "max_temp": "17",
       "comfort_index": "稍有寒意"
