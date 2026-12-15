@@ -1,14 +1,14 @@
 {
   "location": "澎湖縣",
-  "updated_at": "2026-12-15T10:18:10.664945+08:00",
+  "updated_at": "2026-12-15T11:18:11.127263+08:00",
   "forecast": [
     {
-      "start_time": "2026-12-15 06:00:00",
+      "start_time": "2026-12-15 12:00:00",
       "end_time": "2026-12-15 18:00:00",
-      "weather_phenomenon": "多雲時晴",
-      "weather_code": "3",
+      "weather_phenomenon": "多雲",
+      "weather_code": "4",
       "rain_probability": "0",
-      "min_temp": "19",
+      "min_temp": "20",
       "max_temp": "22",
       "comfort_index": "稍有寒意至舒適"
     },
@@ -18,7 +18,7 @@
       "weather_phenomenon": "多雲時晴",
       "weather_code": "3",
       "rain_probability": "0",
-      "min_temp": "20",
+      "min_temp": "19",
       "max_temp": "20",
       "comfort_index": "稍有寒意"
     },
@@ -28,8 +28,8 @@
       "weather_phenomenon": "多雲",
       "weather_code": "4",
       "rain_probability": "0",
-      "min_temp": "20",
-      "max_temp": "24",
+      "min_temp": "19",
+      "max_temp": "23",
       "comfort_index": "稍有寒意至舒適"
     }
   ]
