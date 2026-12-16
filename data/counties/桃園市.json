@@ -1,16 +1,16 @@
 {
   "location": "桃園市",
-  "updated_at": "2026-12-16T22:18:10.318482+08:00",
+  "updated_at": "2026-12-16T23:18:12.591836+08:00",
   "forecast": [
     {
-      "start_time": "2026-12-16 18:00:00",
+      "start_time": "2026-12-17 00:00:00",
       "end_time": "2026-12-17 06:00:00",
       "weather_phenomenon": "陰時多雲",
       "weather_code": "6",
       "rain_probability": "20",
       "min_temp": "19",
       "max_temp": "20",
-      "comfort_index": "稍有寒意至舒適"
+      "comfort_index": "稍有寒意"
     },
     {
       "start_time": "2026-12-17 06:00:00",

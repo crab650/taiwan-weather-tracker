@@ -1,15 +1,15 @@
 {
   "location": "屏東縣",
-  "updated_at": "2026-12-16T22:18:10.318482+08:00",
+  "updated_at": "2026-12-16T23:18:12.591836+08:00",
   "forecast": [
     {
-      "start_time": "2026-12-16 18:00:00",
+      "start_time": "2026-12-17 00:00:00",
       "end_time": "2026-12-17 06:00:00",
-      "weather_phenomenon": "多雲時陰",
-      "weather_code": "5",
+      "weather_phenomenon": "多雲",
+      "weather_code": "4",
       "rain_probability": "10",
       "min_temp": "20",
-      "max_temp": "25",
+      "max_temp": "22",
       "comfort_index": "舒適"
     },
     {
