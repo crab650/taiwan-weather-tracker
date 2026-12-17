@@ -1,16 +1,16 @@
 {
   "location": "苗栗縣",
-  "updated_at": "2026-12-17T22:18:08.841753+08:00",
+  "updated_at": "2026-12-17T23:18:10.524588+08:00",
   "forecast": [
     {
-      "start_time": "2026-12-17 18:00:00",
+      "start_time": "2026-12-18 00:00:00",
       "end_time": "2026-12-18 06:00:00",
-      "weather_phenomenon": "陰時多雲短暫陣雨",
-      "weather_code": "10",
+      "weather_phenomenon": "陰短暫雨",
+      "weather_code": "11",
       "rain_probability": "30",
       "min_temp": "18",
-      "max_temp": "20",
-      "comfort_index": "稍有寒意至舒適"
+      "max_temp": "19",
+      "comfort_index": "稍有寒意"
     },
     {
       "start_time": "2026-12-18 06:00:00",
