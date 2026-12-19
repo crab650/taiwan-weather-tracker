@@ -1,26 +1,16 @@
 {
   "location": "桃園市",
-  "updated_at": "2026-12-19T16:18:11.062510+08:00",
+  "updated_at": "2026-12-19T17:18:10.511043+08:00",
   "forecast": [
-    {
-      "start_time": "2026-12-19 12:00:00",
-      "end_time": "2026-12-19 18:00:00",
-      "weather_phenomenon": "陰短暫陣雨",
-      "weather_code": "11",
-      "rain_probability": "70",
-      "min_temp": "20",
-      "max_temp": "22",
-      "comfort_index": "舒適"
-    },
     {
       "start_time": "2026-12-19 18:00:00",
       "end_time": "2026-12-20 06:00:00",
       "weather_phenomenon": "陰陣雨",
       "weather_code": "14",
       "rain_probability": "100",
-      "min_temp": "16",
-      "max_temp": "20",
-      "comfort_index": "寒冷至舒適"
+      "min_temp": "15",
+      "max_temp": "19",
+      "comfort_index": "寒冷至稍有寒意"
     },
     {
       "start_time": "2026-12-20 06:00:00",
@@ -29,7 +19,17 @@
       "weather_code": "14",
       "rain_probability": "100",
       "min_temp": "14",
-      "max_temp": "16",
+      "max_temp": "15",
+      "comfort_index": "寒冷"
+    },
+    {
+      "start_time": "2026-12-20 18:00:00",
+      "end_time": "2026-12-21 06:00:00",
+      "weather_phenomenon": "陰短暫雨",
+      "weather_code": "11",
+      "rain_probability": "60",
+      "min_temp": "12",
+      "max_temp": "14",
       "comfort_index": "寒冷"
     }
   ]
