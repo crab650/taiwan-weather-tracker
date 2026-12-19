@@ -1,24 +1,14 @@
 {
   "location": "新竹縣",
-  "updated_at": "2026-12-20T04:18:10.916363+08:00",
+  "updated_at": "2026-12-20T05:18:09.601482+08:00",
   "forecast": [
-    {
-      "start_time": "2026-12-20 00:00:00",
-      "end_time": "2026-12-20 06:00:00",
-      "weather_phenomenon": "陰陣雨",
-      "weather_code": "14",
-      "rain_probability": "100",
-      "min_temp": "15",
-      "max_temp": "17",
-      "comfort_index": "寒冷至稍有寒意"
-    },
     {
       "start_time": "2026-12-20 06:00:00",
       "end_time": "2026-12-20 18:00:00",
       "weather_phenomenon": "陰陣雨",
       "weather_code": "14",
       "rain_probability": "90",
-      "min_temp": "14",
+      "min_temp": "13",
       "max_temp": "16",
       "comfort_index": "寒冷至稍有寒意"
     },
@@ -31,6 +21,16 @@
       "min_temp": "13",
       "max_temp": "14",
       "comfort_index": "寒冷"
+    },
+    {
+      "start_time": "2026-12-21 06:00:00",
+      "end_time": "2026-12-21 18:00:00",
+      "weather_phenomenon": "多雲",
+      "weather_code": "4",
+      "rain_probability": "10",
+      "min_temp": "13",
+      "max_temp": "17",
+      "comfort_index": "寒冷至稍有寒意"
     }
   ]
 }
