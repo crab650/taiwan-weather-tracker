@@ -1,16 +1,16 @@
 {
   "location": "屏東縣",
-  "updated_at": "2026-12-20T10:18:09.405520+08:00",
+  "updated_at": "2026-12-20T11:18:11.667419+08:00",
   "forecast": [
     {
-      "start_time": "2026-12-20 06:00:00",
+      "start_time": "2026-12-20 12:00:00",
       "end_time": "2026-12-20 18:00:00",
-      "weather_phenomenon": "陰時多雲短暫陣雨",
-      "weather_code": "10",
-      "rain_probability": "40",
+      "weather_phenomenon": "陰短暫雨",
+      "weather_code": "11",
+      "rain_probability": "30",
       "min_temp": "18",
-      "max_temp": "21",
-      "comfort_index": "稍有寒意至舒適"
+      "max_temp": "20",
+      "comfort_index": "稍有寒意"
     },
     {
       "start_time": "2026-12-20 18:00:00",
@@ -18,7 +18,7 @@
       "weather_phenomenon": "多雲時陰",
       "weather_code": "5",
       "rain_probability": "0",
-      "min_temp": "14",
+      "min_temp": "15",
       "max_temp": "18",
       "comfort_index": "寒冷至稍有寒意"
     },
@@ -28,7 +28,7 @@
       "weather_phenomenon": "多雲時陰",
       "weather_code": "5",
       "rain_probability": "0",
-      "min_temp": "14",
+      "min_temp": "15",
       "max_temp": "22",
       "comfort_index": "寒冷至舒適"
     }
