@@ -1,15 +1,15 @@
 {
   "location": "宜蘭縣",
-  "updated_at": "2026-12-20T22:18:08.837827+08:00",
+  "updated_at": "2026-12-20T23:18:10.261027+08:00",
   "forecast": [
     {
-      "start_time": "2026-12-20 18:00:00",
+      "start_time": "2026-12-21 00:00:00",
       "end_time": "2026-12-21 06:00:00",
       "weather_phenomenon": "陰天",
       "weather_code": "7",
       "rain_probability": "20",
       "min_temp": "13",
-      "max_temp": "14",
+      "max_temp": "13",
       "comfort_index": "寒冷"
     },
     {
