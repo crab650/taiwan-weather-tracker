@@ -1,24 +1,24 @@
 {
   "location": "高雄市",
-  "updated_at": "2026-12-21T10:18:08.806906+08:00",
+  "updated_at": "2026-12-21T11:18:11.876048+08:00",
   "forecast": [
     {
-      "start_time": "2026-12-21 06:00:00",
+      "start_time": "2026-12-21 12:00:00",
       "end_time": "2026-12-21 18:00:00",
-      "weather_phenomenon": "多雲時晴",
-      "weather_code": "3",
+      "weather_phenomenon": "晴時多雲",
+      "weather_code": "2",
       "rain_probability": "0",
-      "min_temp": "16",
+      "min_temp": "21",
       "max_temp": "22",
-      "comfort_index": "寒冷至舒適"
+      "comfort_index": "舒適"
     },
     {
       "start_time": "2026-12-21 18:00:00",
       "end_time": "2026-12-22 06:00:00",
       "weather_phenomenon": "晴時多雲",
       "weather_code": "2",
-      "rain_probability": "0",
-      "min_temp": "18",
+      "rain_probability": "10",
+      "min_temp": "17",
       "max_temp": "21",
       "comfort_index": "稍有寒意至舒適"
     },
@@ -27,9 +27,9 @@
       "end_time": "2026-12-22 18:00:00",
       "weather_phenomenon": "晴時多雲",
       "weather_code": "2",
-      "rain_probability": "0",
-      "min_temp": "18",
-      "max_temp": "24",
+      "rain_probability": "10",
+      "min_temp": "17",
+      "max_temp": "25",
       "comfort_index": "稍有寒意至舒適"
     }
   ]
