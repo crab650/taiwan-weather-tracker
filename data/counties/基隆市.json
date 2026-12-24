@@ -1,23 +1,13 @@
 {
   "location": "基隆市",
-  "updated_at": "2026-12-24T16:18:11.668140+08:00",
+  "updated_at": "2026-12-24T17:18:11.791729+08:00",
   "forecast": [
-    {
-      "start_time": "2026-12-24 12:00:00",
-      "end_time": "2026-12-24 18:00:00",
-      "weather_phenomenon": "多雲",
-      "weather_code": "4",
-      "rain_probability": "10",
-      "min_temp": "21",
-      "max_temp": "23",
-      "comfort_index": "舒適"
-    },
     {
       "start_time": "2026-12-24 18:00:00",
       "end_time": "2026-12-25 06:00:00",
       "weather_phenomenon": "多雲時陰短暫雨",
       "weather_code": "9",
-      "rain_probability": "90",
+      "rain_probability": "80",
       "min_temp": "19",
       "max_temp": "21",
       "comfort_index": "稍有寒意至舒適"
@@ -27,10 +17,20 @@
       "end_time": "2026-12-25 18:00:00",
       "weather_phenomenon": "陰短暫雨",
       "weather_code": "11",
-      "rain_probability": "100",
-      "min_temp": "14",
+      "rain_probability": "80",
+      "min_temp": "13",
       "max_temp": "19",
       "comfort_index": "寒冷至稍有寒意"
+    },
+    {
+      "start_time": "2026-12-25 18:00:00",
+      "end_time": "2026-12-26 06:00:00",
+      "weather_phenomenon": "陰短暫雨",
+      "weather_code": "11",
+      "rain_probability": "80",
+      "min_temp": "12",
+      "max_temp": "13",
+      "comfort_index": "寒冷"
     }
   ]
 }
