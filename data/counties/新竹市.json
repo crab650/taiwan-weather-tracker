@@ -1,15 +1,15 @@
 {
   "location": "新竹市",
-  "updated_at": "2026-12-24T22:18:09.295253+08:00",
+  "updated_at": "2026-12-24T23:18:11.687092+08:00",
   "forecast": [
     {
-      "start_time": "2026-12-24 18:00:00",
+      "start_time": "2026-12-25 00:00:00",
       "end_time": "2026-12-25 06:00:00",
-      "weather_phenomenon": "晴時多雲",
-      "weather_code": "2",
-      "rain_probability": "20",
+      "weather_phenomenon": "多雲短暫雨",
+      "weather_code": "8",
+      "rain_probability": "30",
       "min_temp": "19",
-      "max_temp": "22",
+      "max_temp": "20",
       "comfort_index": "稍有寒意至舒適"
     },
     {
