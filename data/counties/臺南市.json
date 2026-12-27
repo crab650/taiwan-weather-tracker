@@ -1,36 +1,36 @@
 {
   "location": "臺南市",
-  "updated_at": "2026-12-28T04:18:12.115339+08:00",
+  "updated_at": "2026-12-28T05:18:10.853255+08:00",
   "forecast": [
-    {
-      "start_time": "2026-12-28 00:00:00",
-      "end_time": "2026-12-28 06:00:00",
-      "weather_phenomenon": "多雲",
-      "weather_code": "4",
-      "rain_probability": "10",
-      "min_temp": "11",
-      "max_temp": "12",
-      "comfort_index": "寒冷"
-    },
     {
       "start_time": "2026-12-28 06:00:00",
       "end_time": "2026-12-28 18:00:00",
-      "weather_phenomenon": "晴時多雲",
-      "weather_code": "2",
+      "weather_phenomenon": "陰時多雲",
+      "weather_code": "6",
       "rain_probability": "10",
-      "min_temp": "11",
+      "min_temp": "12",
       "max_temp": "21",
       "comfort_index": "寒冷至稍有寒意"
     },
     {
       "start_time": "2026-12-28 18:00:00",
       "end_time": "2026-12-29 06:00:00",
-      "weather_phenomenon": "晴時多雲",
-      "weather_code": "2",
+      "weather_phenomenon": "陰天",
+      "weather_code": "7",
       "rain_probability": "20",
       "min_temp": "16",
       "max_temp": "19",
       "comfort_index": "稍有寒意"
+    },
+    {
+      "start_time": "2026-12-29 06:00:00",
+      "end_time": "2026-12-29 18:00:00",
+      "weather_phenomenon": "多雲時陰",
+      "weather_code": "5",
+      "rain_probability": "20",
+      "min_temp": "16",
+      "max_temp": "23",
+      "comfort_index": "稍有寒意至舒適"
     }
   ]
 }
