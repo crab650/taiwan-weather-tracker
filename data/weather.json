@@ -1,18 +1,18 @@
 {
   "dataset_id": "F-C0032-001",
   "title": "台灣今明36小時天氣預報",
-  "updated_at": "2026-12-27T22:18:09.759726+08:00",
+  "updated_at": "2026-12-27T23:18:11.331312+08:00",
   "location_count": 22,
   "locations": {
     "嘉義縣": [
       {
-        "start_time": "2026-12-27 18:00:00",
+        "start_time": "2026-12-28 00:00:00",
         "end_time": "2026-12-28 06:00:00",
         "weather_phenomenon": "多雲",
         "weather_code": "4",
         "rain_probability": "10",
         "min_temp": "11",
-        "max_temp": "13",
+        "max_temp": "11",
         "comfort_index": "寒冷"
       },
       {
@@ -38,10 +38,10 @@
     ],
     "新北市": [
       {
-        "start_time": "2026-12-27 18:00:00",
+        "start_time": "2026-12-28 00:00:00",
         "end_time": "2026-12-28 06:00:00",
-        "weather_phenomenon": "多雲時陰",
-        "weather_code": "5",
+        "weather_phenomenon": "多雲",
+        "weather_code": "4",
         "rain_probability": "10",
         "min_temp": "11",
         "max_temp": "11",
@@ -70,13 +70,13 @@
     ],
     "嘉義市": [
       {
-        "start_time": "2026-12-27 18:00:00",
+        "start_time": "2026-12-28 00:00:00",
         "end_time": "2026-12-28 06:00:00",
-        "weather_phenomenon": "陰時多雲",
-        "weather_code": "6",
+        "weather_phenomenon": "多雲",
+        "weather_code": "4",
         "rain_probability": "10",
         "min_temp": "10",
-        "max_temp": "12",
+        "max_temp": "11",
         "comfort_index": "非常寒冷至寒冷"
       },
       {
@@ -102,10 +102,10 @@
     ],
     "新竹縣": [
       {
-        "start_time": "2026-12-27 18:00:00",
+        "start_time": "2026-12-28 00:00:00",
         "end_time": "2026-12-28 06:00:00",
-        "weather_phenomenon": "多雲時晴",
-        "weather_code": "3",
+        "weather_phenomenon": "晴時多雲",
+        "weather_code": "2",
         "rain_probability": "10",
         "min_temp": "10",
         "max_temp": "11",
@@ -134,10 +134,10 @@
     ],
     "新竹市": [
       {
-        "start_time": "2026-12-27 18:00:00",
+        "start_time": "2026-12-28 00:00:00",
         "end_time": "2026-12-28 06:00:00",
-        "weather_phenomenon": "多雲時晴",
-        "weather_code": "3",
+        "weather_phenomenon": "晴時多雲",
+        "weather_code": "2",
         "rain_probability": "10",
         "min_temp": "10",
         "max_temp": "11",
@@ -166,7 +166,7 @@
     ],
     "臺北市": [
       {
-        "start_time": "2026-12-27 18:00:00",
+        "start_time": "2026-12-28 00:00:00",
         "end_time": "2026-12-28 06:00:00",
         "weather_phenomenon": "陰天",
         "weather_code": "7",
@@ -198,13 +198,13 @@
     ],
     "臺南市": [
       {
-        "start_time": "2026-12-27 18:00:00",
+        "start_time": "2026-12-28 00:00:00",
         "end_time": "2026-12-28 06:00:00",
-        "weather_phenomenon": "陰時多雲",
-        "weather_code": "6",
+        "weather_phenomenon": "多雲",
+        "weather_code": "4",
         "rain_probability": "10",
         "min_temp": "11",
-        "max_temp": "14",
+        "max_temp": "12",
         "comfort_index": "寒冷"
       },
       {
@@ -230,13 +230,13 @@
     ],
     "宜蘭縣": [
       {
-        "start_time": "2026-12-27 18:00:00",
+        "start_time": "2026-12-28 00:00:00",
         "end_time": "2026-12-28 06:00:00",
         "weather_phenomenon": "陰天",
         "weather_code": "7",
         "rain_probability": "10",
         "min_temp": "11",
-        "max_temp": "12",
+        "max_temp": "11",
         "comfort_index": "寒冷"
       },
       {
@@ -262,14 +262,14 @@
     ],
     "苗栗縣": [
       {
-        "start_time": "2026-12-27 18:00:00",
+        "start_time": "2026-12-28 00:00:00",
         "end_time": "2026-12-28 06:00:00",
-        "weather_phenomenon": "多雲時晴",
-        "weather_code": "3",
+        "weather_phenomenon": "多雲",
+        "weather_code": "4",
         "rain_probability": "10",
         "min_temp": "9",
         "max_temp": "10",
-        "comfort_index": "非常寒冷至寒冷"
+        "comfort_index": "非常寒冷"
       },
       {
         "start_time": "2026-12-28 06:00:00",
@@ -294,13 +294,13 @@
     ],
     "雲林縣": [
       {
-        "start_time": "2026-12-27 18:00:00",
+        "start_time": "2026-12-28 00:00:00",
         "end_time": "2026-12-28 06:00:00",
-        "weather_phenomenon": "陰時多雲",
-        "weather_code": "6",
+        "weather_phenomenon": "多雲",
+        "weather_code": "4",
         "rain_probability": "10",
         "min_temp": "10",
-        "max_temp": "12",
+        "max_temp": "11",
         "comfort_index": "寒冷"
       },
       {
@@ -326,7 +326,7 @@
     ],
     "花蓮縣": [
       {
-        "start_time": "2026-12-27 18:00:00",
+        "start_time": "2026-12-28 00:00:00",
         "end_time": "2026-12-28 06:00:00",
         "weather_phenomenon": "陰天",
         "weather_code": "7",
@@ -358,7 +358,7 @@
     ],
     "臺中市": [
       {
-        "start_time": "2026-12-27 18:00:00",
+        "start_time": "2026-12-28 00:00:00",
         "end_time": "2026-12-28 06:00:00",
         "weather_phenomenon": "陰時多雲",
         "weather_code": "6",
@@ -390,13 +390,13 @@
     ],
     "臺東縣": [
       {
-        "start_time": "2026-12-27 18:00:00",
+        "start_time": "2026-12-28 00:00:00",
         "end_time": "2026-12-28 06:00:00",
-        "weather_phenomenon": "多雲",
-        "weather_code": "4",
+        "weather_phenomenon": "多雲時晴",
+        "weather_code": "3",
         "rain_probability": "10",
         "min_temp": "15",
-        "max_temp": "16",
+        "max_temp": "15",
         "comfort_index": "寒冷"
       },
       {
@@ -422,10 +422,10 @@
     ],
     "桃園市": [
       {
-        "start_time": "2026-12-27 18:00:00",
+        "start_time": "2026-12-28 00:00:00",
         "end_time": "2026-12-28 06:00:00",
-        "weather_phenomenon": "多雲",
-        "weather_code": "4",
+        "weather_phenomenon": "多雲時晴",
+        "weather_code": "3",
         "rain_probability": "10",
         "min_temp": "10",
         "max_temp": "10",
@@ -454,13 +454,13 @@
     ],
     "南投縣": [
       {
-        "start_time": "2026-12-27 18:00:00",
+        "start_time": "2026-12-28 00:00:00",
         "end_time": "2026-12-28 06:00:00",
-        "weather_phenomenon": "陰時多雲",
-        "weather_code": "6",
+        "weather_phenomenon": "多雲時陰",
+        "weather_code": "5",
         "rain_probability": "10",
         "min_temp": "11",
-        "max_temp": "12",
+        "max_temp": "11",
         "comfort_index": "寒冷"
       },
       {
@@ -486,13 +486,13 @@
     ],
     "高雄市": [
       {
-        "start_time": "2026-12-27 18:00:00",
+        "start_time": "2026-12-28 00:00:00",
         "end_time": "2026-12-28 06:00:00",
-        "weather_phenomenon": "多雲時陰",
-        "weather_code": "5",
+        "weather_phenomenon": "多雲",
+        "weather_code": "4",
         "rain_probability": "10",
         "min_temp": "13",
-        "max_temp": "16",
+        "max_temp": "14",
         "comfort_index": "寒冷"
       },
       {
@@ -518,13 +518,13 @@
     ],
     "金門縣": [
       {
-        "start_time": "2026-12-27 18:00:00",
+        "start_time": "2026-12-28 00:00:00",
         "end_time": "2026-12-28 06:00:00",
         "weather_phenomenon": "晴時多雲",
         "weather_code": "2",
         "rain_probability": "0",
         "min_temp": "8",
-        "max_temp": "9",
+        "max_temp": "8",
         "comfort_index": "非常寒冷"
       },
       {
@@ -550,14 +550,14 @@
     ],
     "屏東縣": [
       {
-        "start_time": "2026-12-27 18:00:00",
+        "start_time": "2026-12-28 00:00:00",
         "end_time": "2026-12-28 06:00:00",
-        "weather_phenomenon": "晴時多雲",
-        "weather_code": "2",
+        "weather_phenomenon": "多雲時晴",
+        "weather_code": "3",
         "rain_probability": "10",
         "min_temp": "13",
-        "max_temp": "16",
-        "comfort_index": "寒冷至稍有寒意"
+        "max_temp": "14",
+        "comfort_index": "寒冷"
       },
       {
         "start_time": "2026-12-28 06:00:00",
@@ -582,11 +582,11 @@
     ],
     "基隆市": [
       {
-        "start_time": "2026-12-27 18:00:00",
+        "start_time": "2026-12-28 00:00:00",
         "end_time": "2026-12-28 06:00:00",
-        "weather_phenomenon": "陰時多雲短暫雨",
-        "weather_code": "10",
-        "rain_probability": "30",
+        "weather_phenomenon": "陰時多雲",
+        "weather_code": "6",
+        "rain_probability": "10",
         "min_temp": "12",
         "max_temp": "12",
         "comfort_index": "寒冷"
@@ -614,12 +614,12 @@
     ],
     "澎湖縣": [
       {
-        "start_time": "2026-12-27 18:00:00",
+        "start_time": "2026-12-28 00:00:00",
         "end_time": "2026-12-28 06:00:00",
-        "weather_phenomenon": "多雲時陰",
-        "weather_code": "5",
+        "weather_phenomenon": "多雲",
+        "weather_code": "4",
         "rain_probability": "0",
-        "min_temp": "14",
+        "min_temp": "15",
         "max_temp": "15",
         "comfort_index": "寒冷"
       },
@@ -646,7 +646,7 @@
     ],
     "彰化縣": [
       {
-        "start_time": "2026-12-27 18:00:00",
+        "start_time": "2026-12-28 00:00:00",
         "end_time": "2026-12-28 06:00:00",
         "weather_phenomenon": "陰時多雲",
         "weather_code": "6",
@@ -678,7 +678,7 @@
     ],
     "連江縣": [
       {
-        "start_time": "2026-12-27 18:00:00",
+        "start_time": "2026-12-28 00:00:00",
         "end_time": "2026-12-28 06:00:00",
         "weather_phenomenon": "晴時多雲",
         "weather_code": "2",
