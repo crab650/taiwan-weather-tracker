@@ -1,36 +1,36 @@
 {
   "location": "雲林縣",
-  "updated_at": "2026-12-27T10:18:11.887781+08:00",
+  "updated_at": "2026-12-27T11:18:10.675843+08:00",
   "forecast": [
     {
-      "start_time": "2026-12-27 06:00:00",
+      "start_time": "2026-12-27 12:00:00",
       "end_time": "2026-12-27 18:00:00",
-      "weather_phenomenon": "多雲時陰",
-      "weather_code": "5",
+      "weather_phenomenon": "陰時多雲",
+      "weather_code": "6",
       "rain_probability": "10",
-      "min_temp": "10",
-      "max_temp": "17",
-      "comfort_index": "寒冷至稍有寒意"
+      "min_temp": "13",
+      "max_temp": "15",
+      "comfort_index": "寒冷"
     },
     {
       "start_time": "2026-12-27 18:00:00",
       "end_time": "2026-12-28 06:00:00",
-      "weather_phenomenon": "晴時多雲",
-      "weather_code": "2",
+      "weather_phenomenon": "多雲時陰",
+      "weather_code": "5",
       "rain_probability": "0",
       "min_temp": "10",
-      "max_temp": "14",
+      "max_temp": "13",
       "comfort_index": "寒冷"
     },
     {
       "start_time": "2026-12-28 06:00:00",
       "end_time": "2026-12-28 18:00:00",
-      "weather_phenomenon": "晴時多雲",
-      "weather_code": "2",
+      "weather_phenomenon": "多雲時晴",
+      "weather_code": "3",
       "rain_probability": "0",
       "min_temp": "10",
       "max_temp": "22",
-      "comfort_index": "寒冷至舒適"
+      "comfort_index": "寒冷至稍有寒意"
     }
   ]
 }
