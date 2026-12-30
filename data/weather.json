@@ -1,7 +1,7 @@
 {
   "dataset_id": "F-C0032-001",
   "title": "台灣今明36小時天氣預報",
-  "updated_at": "2026-12-30T17:18:09.497420+08:00",
+  "updated_at": "2026-12-30T18:18:09.895417+08:00",
   "location_count": 22,
   "locations": {
     "嘉義縣": [
@@ -114,8 +114,8 @@
       {
         "start_time": "2026-12-31 06:00:00",
         "end_time": "2026-12-31 18:00:00",
-        "weather_phenomenon": "晴時多雲",
-        "weather_code": "2",
+        "weather_phenomenon": "多雲時晴",
+        "weather_code": "3",
         "rain_probability": "10",
         "min_temp": "17",
         "max_temp": "22",
@@ -146,8 +146,8 @@
       {
         "start_time": "2026-12-31 06:00:00",
         "end_time": "2026-12-31 18:00:00",
-        "weather_phenomenon": "晴時多雲",
-        "weather_code": "2",
+        "weather_phenomenon": "多雲時晴",
+        "weather_code": "3",
         "rain_probability": "10",
         "min_temp": "16",
         "max_temp": "21",
@@ -178,8 +178,8 @@
       {
         "start_time": "2026-12-31 06:00:00",
         "end_time": "2026-12-31 18:00:00",
-        "weather_phenomenon": "晴時多雲",
-        "weather_code": "2",
+        "weather_phenomenon": "多雲時晴",
+        "weather_code": "3",
         "rain_probability": "20",
         "min_temp": "17",
         "max_temp": "22",
@@ -274,8 +274,8 @@
       {
         "start_time": "2026-12-31 06:00:00",
         "end_time": "2026-12-31 18:00:00",
-        "weather_phenomenon": "晴時多雲",
-        "weather_code": "2",
+        "weather_phenomenon": "多雲時晴",
+        "weather_code": "3",
         "rain_probability": "10",
         "min_temp": "16",
         "max_temp": "23",
@@ -370,8 +370,8 @@
       {
         "start_time": "2026-12-31 06:00:00",
         "end_time": "2026-12-31 18:00:00",
-        "weather_phenomenon": "晴時多雲",
-        "weather_code": "2",
+        "weather_phenomenon": "多雲時晴",
+        "weather_code": "3",
         "rain_probability": "0",
         "min_temp": "17",
         "max_temp": "24",
@@ -594,8 +594,8 @@
       {
         "start_time": "2026-12-31 06:00:00",
         "end_time": "2026-12-31 18:00:00",
-        "weather_phenomenon": "晴時多雲",
-        "weather_code": "2",
+        "weather_phenomenon": "多雲時晴",
+        "weather_code": "3",
         "rain_probability": "10",
         "min_temp": "17",
         "max_temp": "21",

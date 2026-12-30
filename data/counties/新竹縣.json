@@ -1,6 +1,6 @@
 {
   "location": "新竹縣",
-  "updated_at": "2026-12-30T17:18:09.497420+08:00",
+  "updated_at": "2026-12-30T18:18:09.895417+08:00",
   "forecast": [
     {
       "start_time": "2026-12-30 18:00:00",
@@ -15,8 +15,8 @@
     {
       "start_time": "2026-12-31 06:00:00",
       "end_time": "2026-12-31 18:00:00",
-      "weather_phenomenon": "晴時多雲",
-      "weather_code": "2",
+      "weather_phenomenon": "多雲時晴",
+      "weather_code": "3",
       "rain_probability": "10",
       "min_temp": "17",
       "max_temp": "22",
