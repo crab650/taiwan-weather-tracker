@@ -1,26 +1,26 @@
 {
   "location": "彰化縣",
-  "updated_at": "2026-12-30T10:18:09.476037+08:00",
+  "updated_at": "2026-12-30T11:18:11.139519+08:00",
   "forecast": [
     {
-      "start_time": "2026-12-30 06:00:00",
+      "start_time": "2026-12-30 12:00:00",
       "end_time": "2026-12-30 18:00:00",
-      "weather_phenomenon": "多雲時陰",
-      "weather_code": "5",
+      "weather_phenomenon": "晴時多雲",
+      "weather_code": "2",
       "rain_probability": "10",
-      "min_temp": "18",
+      "min_temp": "20",
       "max_temp": "23",
       "comfort_index": "稍有寒意至舒適"
     },
     {
       "start_time": "2026-12-30 18:00:00",
       "end_time": "2026-12-31 06:00:00",
-      "weather_phenomenon": "多雲",
-      "weather_code": "4",
+      "weather_phenomenon": "晴時多雲",
+      "weather_code": "2",
       "rain_probability": "0",
       "min_temp": "17",
       "max_temp": "20",
-      "comfort_index": "稍有寒意至舒適"
+      "comfort_index": "稍有寒意"
     },
     {
       "start_time": "2026-12-31 06:00:00",
