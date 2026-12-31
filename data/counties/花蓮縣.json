@@ -1,15 +1,15 @@
 {
   "location": "花蓮縣",
-  "updated_at": "2026-12-31T22:18:10.780720+08:00",
+  "updated_at": "2026-12-31T23:18:12.541673+08:00",
   "forecast": [
     {
-      "start_time": "2026-12-31 18:00:00",
+      "start_time": "2027-01-01 00:00:00",
       "end_time": "2027-01-01 06:00:00",
-      "weather_phenomenon": "多雲短暫雨",
-      "weather_code": "8",
+      "weather_phenomenon": "多雲時陰短暫雨",
+      "weather_code": "9",
       "rain_probability": "40",
       "min_temp": "18",
-      "max_temp": "20",
+      "max_temp": "19",
       "comfort_index": "稍有寒意"
     },
     {
