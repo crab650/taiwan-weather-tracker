@@ -1,24 +1,14 @@
 {
   "location": "臺北市",
-  "updated_at": "2027-01-01T16:18:11.787250+08:00",
+  "updated_at": "2027-01-01T17:18:08.945053+08:00",
   "forecast": [
-    {
-      "start_time": "2027-01-01 12:00:00",
-      "end_time": "2027-01-01 18:00:00",
-      "weather_phenomenon": "陰短暫雨",
-      "weather_code": "11",
-      "rain_probability": "30",
-      "min_temp": "12",
-      "max_temp": "13",
-      "comfort_index": "寒冷"
-    },
     {
       "start_time": "2027-01-01 18:00:00",
       "end_time": "2027-01-02 06:00:00",
       "weather_phenomenon": "陰短暫雨",
       "weather_code": "11",
-      "rain_probability": "60",
-      "min_temp": "13",
+      "rain_probability": "70",
+      "min_temp": "12",
       "max_temp": "13",
       "comfort_index": "寒冷"
     },
@@ -28,8 +18,18 @@
       "weather_phenomenon": "陰時多雲短暫雨",
       "weather_code": "10",
       "rain_probability": "60",
-      "min_temp": "13",
+      "min_temp": "12",
       "max_temp": "14",
+      "comfort_index": "寒冷"
+    },
+    {
+      "start_time": "2027-01-02 18:00:00",
+      "end_time": "2027-01-03 06:00:00",
+      "weather_phenomenon": "多雲時陰",
+      "weather_code": "5",
+      "rain_probability": "20",
+      "min_temp": "12",
+      "max_temp": "13",
       "comfort_index": "寒冷"
     }
   ]

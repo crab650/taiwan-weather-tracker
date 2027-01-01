@@ -1,17 +1,7 @@
 {
   "location": "宜蘭縣",
-  "updated_at": "2027-01-01T16:18:11.787250+08:00",
+  "updated_at": "2027-01-01T17:18:08.945053+08:00",
   "forecast": [
-    {
-      "start_time": "2027-01-01 12:00:00",
-      "end_time": "2027-01-01 18:00:00",
-      "weather_phenomenon": "陰天",
-      "weather_code": "7",
-      "rain_probability": "20",
-      "min_temp": "13",
-      "max_temp": "13",
-      "comfort_index": "寒冷"
-    },
     {
       "start_time": "2027-01-01 18:00:00",
       "end_time": "2027-01-02 06:00:00",
@@ -30,6 +20,16 @@
       "rain_probability": "20",
       "min_temp": "13",
       "max_temp": "14",
+      "comfort_index": "寒冷"
+    },
+    {
+      "start_time": "2027-01-02 18:00:00",
+      "end_time": "2027-01-03 06:00:00",
+      "weather_phenomenon": "陰天",
+      "weather_code": "7",
+      "rain_probability": "20",
+      "min_temp": "13",
+      "max_temp": "13",
       "comfort_index": "寒冷"
     }
   ]
