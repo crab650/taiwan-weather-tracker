@@ -1,15 +1,15 @@
 {
   "location": "金門縣",
-  "updated_at": "2027-01-02T10:18:10.305809+08:00",
+  "updated_at": "2027-01-02T11:18:11.068500+08:00",
   "forecast": [
     {
-      "start_time": "2027-01-02 06:00:00",
+      "start_time": "2027-01-02 12:00:00",
       "end_time": "2027-01-02 18:00:00",
       "weather_phenomenon": "晴時多雲",
       "weather_code": "2",
-      "rain_probability": "20",
-      "min_temp": "10",
-      "max_temp": "14",
+      "rain_probability": "0",
+      "min_temp": "11",
+      "max_temp": "15",
       "comfort_index": "寒冷"
     },
     {
@@ -28,8 +28,8 @@
       "weather_phenomenon": "晴時多雲",
       "weather_code": "2",
       "rain_probability": "0",
-      "min_temp": "10",
-      "max_temp": "14",
+      "min_temp": "9",
+      "max_temp": "15",
       "comfort_index": "非常寒冷至寒冷"
     }
   ]

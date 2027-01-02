@@ -1,14 +1,14 @@
 {
   "location": "南投縣",
-  "updated_at": "2027-01-02T10:18:10.305809+08:00",
+  "updated_at": "2027-01-02T11:18:11.068500+08:00",
   "forecast": [
     {
-      "start_time": "2027-01-02 06:00:00",
+      "start_time": "2027-01-02 12:00:00",
       "end_time": "2027-01-02 18:00:00",
-      "weather_phenomenon": "多雲短暫雨",
-      "weather_code": "8",
-      "rain_probability": "30",
-      "min_temp": "13",
+      "weather_phenomenon": "多雲",
+      "weather_code": "4",
+      "rain_probability": "10",
+      "min_temp": "15",
       "max_temp": "18",
       "comfort_index": "寒冷至稍有寒意"
     },
@@ -18,19 +18,19 @@
       "weather_phenomenon": "晴時多雲",
       "weather_code": "2",
       "rain_probability": "10",
-      "min_temp": "11",
+      "min_temp": "10",
       "max_temp": "15",
-      "comfort_index": "寒冷"
+      "comfort_index": "非常寒冷至寒冷"
     },
     {
       "start_time": "2027-01-03 06:00:00",
       "end_time": "2027-01-03 18:00:00",
       "weather_phenomenon": "晴時多雲",
       "weather_code": "2",
-      "rain_probability": "10",
-      "min_temp": "11",
+      "rain_probability": "0",
+      "min_temp": "10",
       "max_temp": "20",
-      "comfort_index": "寒冷至稍有寒意"
+      "comfort_index": "非常寒冷至稍有寒意"
     }
   ]
 }
