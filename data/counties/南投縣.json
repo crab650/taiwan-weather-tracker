@@ -1,15 +1,15 @@
 {
   "location": "南投縣",
-  "updated_at": "2027-01-02T22:18:09.342366+08:00",
+  "updated_at": "2027-01-02T23:18:10.579384+08:00",
   "forecast": [
     {
-      "start_time": "2027-01-02 18:00:00",
+      "start_time": "2027-01-03 00:00:00",
       "end_time": "2027-01-03 06:00:00",
       "weather_phenomenon": "晴時多雲",
       "weather_code": "2",
-      "rain_probability": "10",
+      "rain_probability": "0",
       "min_temp": "10",
-      "max_temp": "15",
+      "max_temp": "11",
       "comfort_index": "非常寒冷至寒冷"
     },
     {
